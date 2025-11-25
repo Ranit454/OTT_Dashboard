@@ -1,0 +1,17 @@
+# Core dependencies for OTT Analytics Dashboard
+# Python 3.8+ required
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+plotly>=5.17.0
+
+# Web dashboard
+streamlit>=1.28.0
+
+# Optional: for better date parsing and country code handling
+python-dateutil>=2.8.2
+pycountry>=23.12.0
+
